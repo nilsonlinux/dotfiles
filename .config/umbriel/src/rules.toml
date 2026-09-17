@@ -24,12 +24,11 @@ default_maximize = true
 
 [[window_rule]]
 match.app_id = "io.github.kolunmi.Bazaar"
-default_floating = false
+default_maximize = true
 
 [[window_rule]]
-match.is_alone = true
 match.app_id = "^firefox$"
-default_fullscreen = true
+default_maximize = true
 
 # Para o WhatsApp
 [[window_rule]]
@@ -42,11 +41,6 @@ default_scrolling_extent = 0.71
 match.app_id = "org.telegram.desktop"
 default_floating = false
 default_scrolling_extent = 0.28
-
-#Satty
-[[window_rule]]
-match.app_id = "com.gabm.satty"
-default_floating = false
 
 [[layer_rule]]
 match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"

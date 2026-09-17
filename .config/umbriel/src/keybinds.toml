@@ -20,10 +20,7 @@
 "Mod+Shift+P" = "spawn:noctalia msg screenshot-fullscreen"
 "Mod+Shift+W" = "spawn:noctalia msg desktop-widgets-toggle-edit"
 "Mod+Escape" = "spawn:noctalia msg panel-toggle session"
-"Mod+A" = "window-set-width:0.333"
-"Mod+S" = "window-set-width:0.5"
-"Mod+D" = "window-set-width:0.667"
-"Mod+F" = "window-set-width:1.0"
+
 "Mod+WheelUp" = "window-focus-left"
 "Mod+WheelDown" = "window-focus-right"
 "Mod+Shift+WheelUp" = "column-move-left"
@@ -43,4 +40,15 @@
 # Brightness
 "XF86MonBrightnessUp" = "spawn:brightnessctl set +5%"
 "XF86MonBrightnessDown" = "spawn:brightnessctl set 5%-"
+
+"Mod+A" = "window-set-primary-extent:0.333"
+"Mod+S" = "window-set-primary-extent:0.5"
+"Mod+D" = "window-set-primary-extent:0.667"
+"Mod+F" = "window-set-primary-extent:1.0"
+
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Shift+R" = "window-cycle-primary-extent-back"
+"Mod+Alt+R" = "window-cycle-secondary-extent"
+"Mod+Alt+Shift+R" = "window-cycle-secondary-extent-back"
+
 

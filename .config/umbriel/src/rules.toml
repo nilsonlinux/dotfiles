@@ -6,8 +6,8 @@ blur_optimized = true
 [[window_rule]]
 match.app_id = "^dev.noctalia.Noctalia$"
 default_floating = true
-default_size = [1350, 720]
 blur_popups = false
+default_floating_size_px = { width = 1350, height = 715 }
 
 [[window_rule]]
 match.app_id = "^(code|org\\.gnome\\.Nautilus)$"
@@ -16,47 +16,47 @@ opacity = 0.97
 [[window_rule]]
 match.app_id = "de.haeckerfelix.Shortwave"
 default_floating = true
-default_size = [1050, 650]
 blur_popups = false
 
 [[window_rule]]
-match.app_id = "code"
-default_floating = false
-default_width = 1.00
+match.app_id = "^code$"
+default_maximize = true
 
 [[window_rule]]
 match.app_id = "io.github.kolunmi.Bazaar"
 default_floating = false
-default_width = 1.00
 
 [[window_rule]]
-match.app_id = "firefox"
-default_floating = false
-default_width = 1.00
+match.is_alone = true
+match.app_id = "^firefox$"
+default_fullscreen = true
 
 # Para o WhatsApp
 [[window_rule]]
 match.app_id = "WhatsApp Desktop"
 default_floating = false
-default_width = 0.71
+default_scrolling_extent = 0.71
 
 # Para o Telegram  
 [[window_rule]]
 match.app_id = "org.telegram.desktop"
 default_floating = false
-default_width = 0.29
+default_scrolling_extent = 0.28
 
 #Satty
 [[window_rule]]
 match.app_id = "com.gabm.satty"
 default_floating = false
-default_width = 1.00
 
 [[layer_rule]]
 match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
 blur = true
 blur_ignore_alpha = 0.5
 blur_popups = true
+
+[[window_rule]]
+match.app_id = "^(code|org\\.gnome\\.Nautilus)$"
+opacity = 0.97
 
 # Enable blur for every window
 [[window_rule]]
@@ -65,7 +65,6 @@ blur = true
 # Wide columns for browsers
 [[window_rule]]
 match.app_id = "^(helium|chromium)$"
-default_width = 0.75
 
 # Always use VRR while a game is focused
 [[window_rule]]
@@ -76,10 +75,10 @@ vrr = "always"
 [[window_rule]]
 match.app_id = "^(code|org\\.gnome\\.Nautilus)$"
 opacity = 0.97
+default_scrolling_extent = 0.52
 
 [[window_rule]]
 match.app_id = "^(Alacritty|kitty|org\\.gnome\\.Nautilus)$"
-default_width = 0.55
 
 # Float utility windows
 [[window_rule]]
@@ -112,14 +111,7 @@ default_pinned = true
 [[window_rule]]
 match.app_id = "^dev.noctalia.UmbrielSharePicker$"
 default_floating = true
-default_size = [800, 600]
 default_position = { x = 32, y = 32, anchor = "bottom_right" }
-
-# Swash
-[[window_rule]]
-match.app_id = "^dev.lemmy.swash$"
-default_floating = true
-default_size = [1000, 900]
 
 # Dim unfocused windows
 [[window_rule]]
